@@ -19,10 +19,13 @@ PowerShell (use absolute paths):
 
 ```powershell
 $py = "$env:APPDATA/uv/tools/docling/Scripts/python.exe"
-$reader = "$env:USERPROFILE/.claude/skills/pdf-reader/scripts/read_pdf.py"
-Set-Location "$env:USERPROFILE/.claude/skills/pdf-reader/scripts"
-& $py -I $reader 'C:/absolute/path/report.pdf' --start 1 --end 5 --mode text
+$reader = "$env:USERPROFILE/.agents/skills/pdf-reader/scripts/read_pdf.py"
+$workspace = "$env:LOCALAPPDATA/opencode/pdf-reader-workspace"
+Set-Location "$env:USERPROFILE/.agents/skills/pdf-reader/scripts"
+& $py -I $reader 'C:/absolute/path/report.pdf' --workspace $workspace --start 1 --end 5 --mode text
 ```
+
+OpenCode discovers this skill through `~/.agents/skills/pdf-reader`; `~/.config/opencode/skills/pdf-reader` is a compatibility link to the same repository. Claude Code is not required. Always pass `--workspace` as above to keep generated documents outside the skill repository.
 
 With Git Bash, use quoted absolute executable/script paths instead of PowerShell variables. Run from the trusted `scripts` directory. The helper also sets its own working directory there.
 
