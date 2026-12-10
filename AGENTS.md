@@ -6,6 +6,8 @@ Docling install. No API key or upload service is involved.
 
 ## What is in the repo
 
+- `README.md`: short user guide and install steps.
+- `LICENSE`: MIT license.
 - `SKILL.md`: the skill. YAML frontmatter (`name`, `description`) plus the
   instructions the agent follows.
 - `scripts/read_pdf.py`: the bounded extraction helper (Python 3.11, run
@@ -43,8 +45,7 @@ or CI.
 - Syntax check: `python -I -m py_compile scripts/read_pdf.py` (exit 0, no
   output).
 - Lint (workspace default for Python): `ruff check scripts/read_pdf.py`.
-  Healthy output is `All checks passed!`. As of 2026-12-10 it reports two
-  `I001` import-order findings; they are known and not yet fixed.
+  Healthy output is `All checks passed!`.
 - Evals: `evals/evals.json` must stay valid JSON. The regression tests
   (`test_*.py`, `verify_smoke.py`) live in a sibling `pdf-reader-workspace`
   directory outside this repo; see `SKILL.md`.

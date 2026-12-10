@@ -6,15 +6,15 @@ import hashlib
 import ipaddress
 import json
 import os
-from pathlib import Path
-import socket
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
 import time
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 MAX_BYTES = 50 * 1024 * 1024
 TRUSTED = Path(__file__).resolve().parent
@@ -127,7 +127,11 @@ def extract(args) -> None:
     if args.mode in ("structured", "ocr"):
         from docling.datamodel.accelerator_options import AcceleratorOptions
         from docling.datamodel.base_models import InputFormat
-        from docling.datamodel.pipeline_options import PdfPipelineOptions, RapidOcrOptions, OcrMode
+        from docling.datamodel.pipeline_options import (
+            OcrMode,
+            PdfPipelineOptions,
+            RapidOcrOptions,
+        )
         from docling.document_converter import DocumentConverter, PdfFormatOption
 
         options = PdfPipelineOptions(

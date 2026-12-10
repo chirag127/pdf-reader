@@ -8,3 +8,4 @@ license: MIT
 - [Architecture](architecture.md): how `read_pdf.py` downloads, isolates
   and extracts PDFs, and where output goes.
 - [Commands](commands.md): how to run, check and lint the skill.
+- [Decisions](decisions.md): repo ownership and commit identity rules.

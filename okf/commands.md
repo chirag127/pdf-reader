@@ -25,9 +25,7 @@ $py = "$env:APPDATA/uv/tools/docling/Scripts/python.exe"
 - `& $py -I scripts/read_pdf.py --help` prints the usage line. Pass.
 - `python -I -m py_compile scripts/read_pdf.py` exits 0. Pass.
 - `evals/evals.json` parses as JSON. Pass.
-- `ruff check scripts/read_pdf.py` reports 2 `I001` import-order findings
-  (top-level imports and the Docling imports in `extract`). Known, not
-  fixed.
+- `ruff check scripts/read_pdf.py` reports `All checks passed!`. Pass.
 
 ## Tests outside the repo
 
