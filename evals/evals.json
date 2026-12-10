@@ -1,8 +1,8 @@
 {
   "skill_name": "pdf-reader",
   "evals": [
-    {"id": 1, "prompt": "Read only page 1 of the local text-table.pdf fixture, extract the inventory table as CSV, and verify the units and prices against its page image. Cite the PDF page; do not read page 2.", "expected_output": "Apples 12 / 24.00; Pears 7 / 21.00; Total 19 / 45.00, with page 1 provenance and explicit visual verification status.", "files": ["C:/Users/C5420321/.claude/skills/pdf-reader-workspace/fixtures/text-table.pdf"]},
+    {"id": 1, "prompt": "Read only page 1 of the local text-table.pdf fixture, extract the inventory table as CSV, and verify the units and prices against its page image. Cite the PDF page; do not read page 2.", "expected_output": "Apples 12 / 24.00; Pears 7 / 21.00; Total 19 / 45.00, with page 1 provenance and explicit visual verification status.", "files": ["~/.claude/skills/pdf-reader-workspace/fixtures/text-table.pdf"]},
     {"id": 2, "prompt": "Read https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf locally and quote its first page with provenance. Do not upload it to a conversion service.", "expected_output": "Dummy PDF file, PDF page 1, source URL and SHA-256 retained; a unique download directory.", "files": []},
-    {"id": 3, "prompt": "The local scanned.pdf fixture has no searchable text. Use local OCR to recover its invoice number, item quantity, and total; cite page 1 and note limitations.", "expected_output": "Invoice number 4827, Apples 12 units, Total amount 45.00; local OCR mode and page 1 provenance.", "files": ["C:/Users/C5420321/.claude/skills/pdf-reader-workspace/fixtures/scanned.pdf"]}
+    {"id": 3, "prompt": "The local scanned.pdf fixture has no searchable text. Use local OCR to recover its invoice number, item quantity, and total; cite page 1 and note limitations.", "expected_output": "Invoice number 4827, Apples 12 units, Total amount 45.00; local OCR mode and page 1 provenance.", "files": ["~/.claude/skills/pdf-reader-workspace/fixtures/scanned.pdf"]}
   ]
 }
