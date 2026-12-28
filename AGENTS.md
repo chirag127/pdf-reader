@@ -61,7 +61,11 @@ or CI.
   `pdf-reader`.
 - The repo is public. Never commit credentials, personal data, user paths
   or company hosts.
-- Commit on `main` only. Use the GitHub noreply commit identity.
+- Keep `main` as the default branch and preserve linear history. Short-lived
+  topic branches may prepare or address a PR; no already-open PR is required.
+  This does not authorize pushes, publication, worktrees, destructive commands,
+  or switching a shared checkout with unrelated work. Use the GitHub noreply
+  commit identity.
 
 ## Knowledge
 
